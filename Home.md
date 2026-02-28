@@ -1,4 +1,4 @@
-'''mermaid
+```mermaid
 graph TD
     %% 定义样式类
     classDef host fill:#e3f2fd,stroke:#1565c0,stroke-width:2px;
@@ -65,4 +65,4 @@ graph TD
 
     %% 布局优化
     linkStyle 4,5,6,7 stroke:#ff9800,stroke-width:2px;
-'''
+```
